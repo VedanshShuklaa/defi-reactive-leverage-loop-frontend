@@ -1,0 +1,18 @@
+{
+  "chainId": 11155111,
+  "chainName": "Sepolia",
+  "rpcUrl": "https://rpc.sepolia.org",
+  "explorer": "https://sepolia.etherscan.io",
+  "weth": "0x9ba865d92135688aBDe4Bc7fB82428D6dBB5F2B3",
+  "usdc": "0xc7C4D87b7cdaF50Df5Fc572413A83F7b41135770",
+  "oracle": "0x9B3399862126d8C81856397AA8641465d4297195",
+  "lendingPool": "0x2A2ca9296BB0eD48E17d9A9911F7Dfa161d7Ce57",
+  "uniswapPool": "0xE0B6E25bd58089BF1E432Bb0D47cd690ef7d78DB",
+  "loopOriginHelper": "0xFA11a6aC801D4FF79cB6fcCF46281082B3aC7445",
+  "loopExecutor": "0x5d378Ff027651d6a8F59044CDB7Bb40DB53FDeF7",
+  "reactive": {
+    "chainId": 5318007,
+    "loopReactive": "0x8076B704d48e165B0f9Ba7cBA32244a2be59b076",
+    "explorer": "https://lasna.reactscan.net"
+  }
+}
